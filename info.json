@@ -1159,4 +1159,9 @@
    "devices": ["REDMINOTE8171E6756BC6DAE2F"],
    "expiry": "02-11-2027 12:00 PM"
 },
+   "sadas.resti89": {
+   "password": "$2y$12$GgIMWCtQnp/dRrc/c7p8Fe1OynyO/311e1MgagtGVT4MoS1OPzKvi",
+   "devices": ["SM-M215FC3F7CECF3B73804D"],
+   "expiry": "02-12-2027 12:00 PM"
+},
 }
