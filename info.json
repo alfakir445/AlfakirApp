@@ -1169,4 +1169,9 @@
    "devices": ["SM-S921B136C6D5D3F138941"],
    "expiry": "02-12-2027 12:00 PM"
 },
+   "sadas.delisselvi": {
+   "password": "$2y$12$poygZBjNcy7eYkJbPp7qCuhpzqZrQo/hBcWcgdyzqKSIhG6ul1MsW",
+   "devices": ["SM-A245FA5C12B9733DA018D"],
+   "expiry": "02-12-2027 12:00 PM"
+},
 }
