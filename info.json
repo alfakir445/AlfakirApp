@@ -1174,4 +1174,9 @@
    "devices": ["SM-A245FA5C12B9733DA018D"],
    "expiry": "02-12-2027 12:00 PM"
 },
+   "sadas.enungaziz": {
+   "password": "$2y$12$DfOvLyek3z.R6Jz9d.FeRuA9wFyEJTPgbxV7MkOUAAkEMSoo9qRYu",
+   "devices": ["CPH2599B11B007AC7C04050"],
+   "expiry": "02-12-2027 12:00 PM"
+},
 }
