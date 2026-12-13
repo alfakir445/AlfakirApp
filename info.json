@@ -1179,4 +1179,9 @@
    "devices": ["CPH2599B11B007AC7C04050"],
    "expiry": "02-12-2027 12:00 PM"
 },
+   "sadas.ivanawati": {
+   "password": "$2y$12$TNNet6EAeiIb8moUeJuNRuGOp7n01gHjW3lzyFk7KRNKHAfGKX.ay",
+   "devices": ["CPH247333BBC35BD655031A"],
+   "expiry": "09-12-2027 12:00 PM"
+},
 }
