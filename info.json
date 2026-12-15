@@ -1184,4 +1184,9 @@
    "devices": ["CPH247333BBC35BD655031A"],
    "expiry": "09-12-2027 12:00 PM"
 },
+   "sadas.suherman": {
+   "password": "$2y$12$pRo..151ZbUWhrjKgZZalOanNlzajag51134AgGL.nSSAZTO/oFr6",
+   "devices": ["SM-S911B035FD030870CC152"],
+   "expiry": "01-12-2027 12:00 PM"
+},
 }
