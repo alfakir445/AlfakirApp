@@ -332,7 +332,7 @@
    "kmob.nira": {
    "password": "$2y$12$nDQ1Seg/ahtLU3TVKWeKluy.fF7GzsN6E1UYnLgLyZG.dLEAPGTBe",
    "devices": ["21061119AG2F2BEE5D5FBB3F07"],
-   "expiry": "08-12-2027 12:00 PM"
+   "expiry": "08-12-2026 12:00 PM"
 },
    "sadas.enokspdi": {
    "password": "$2y$12$PBScgNXCjNOjOQsaebG2.urJ2CYMqcPAyWquRHMCbVX6MgdLk9nsa",
@@ -1187,6 +1187,6 @@
    "sadas.suherman": {
    "password": "$2y$12$pRo..151ZbUWhrjKgZZalOanNlzajag51134AgGL.nSSAZTO/oFr6",
    "devices": ["SM-S911B035FD030870CC152"],
-   "expiry": "01-12-2027 12:00 PM"
+   "expiry": "01-12-2026 12:00 PM"
 },
 }
